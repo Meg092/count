@@ -5,6 +5,7 @@ import 'package:count_down/pages/countdown_create_countdown/countdown_create_cou
 import 'package:count_down/pages/countdown_create_percentage/countdown_create_percentage_binding.dart';
 import 'package:count_down/pages/countdown_create_percentage/countdown_create_percentage_view.dart';
 import 'package:count_down/pages/countdown_detail/countdown_detail_binding.dart';
+import 'package:count_down/pages/countdown_detail/countdown_detail_start.dart';
 import 'package:count_down/pages/countdown_detail/countdown_detail_view.dart';
 import 'package:count_down/pages/countdown_home/countdown_home_binding.dart';
 import 'package:count_down/pages/countdown_home/countdown_home_view.dart';
@@ -14,6 +15,8 @@ import 'package:count_down/pages/countdown_settings/countdown_settings_binding.d
 import 'package:count_down/pages/countdown_settings/countdown_settings_view.dart';
 import 'package:count_down/pages/countdown_tab/countdown_tab_binding.dart';
 import 'package:count_down/pages/countdown_tab/countdown_tab_view.dart';
+import 'package:count_down/pages/countdown_timer/countdown_timer_binding.dart';
+import 'package:count_down/pages/countdown_timer/countdown_timer_view.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
@@ -49,7 +52,7 @@ class MyApp extends StatelessWidget {
         return GetMaterialApp(
           debugShowCheckedModeBanner: false,
           getPages: Counts,
-          initialRoute: '/countdown_tab',
+          initialRoute: '/',
           theme: ThemeData(
             useMaterial3: true,
             primaryColor: primaryColor,
@@ -104,6 +107,14 @@ class MyApp extends StatelessWidget {
 }
 List<GetPage<dynamic>> Counts = [
   GetPage(
+    name: '/',
+    page: () => const CountdownTimerView(),
+    binding: CountdownTimerBinding(),
+    transition: Transition.cupertino,
+    popGesture: true,
+    preventDuplicates: false,
+  ),
+  GetPage(
     name: '/countdown_tab',
     page: () => const CountdownTabView(),
     binding: CountdownTabBinding(),
@@ -147,6 +158,13 @@ List<GetPage<dynamic>> Counts = [
     name: '/countdown_detail',
     page: () => const CountdownDetailView(),
     binding: CountdownDetailBinding(),
+    transition: Transition.cupertino,
+    popGesture: true,
+    preventDuplicates: false,
+  ),
+  GetPage(
+    name: '/countdown_detail_start',
+    page: () => CountdownDetailStart(),
     transition: Transition.cupertino,
     popGesture: true,
     preventDuplicates: false,

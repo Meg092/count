@@ -23,7 +23,7 @@ class CountdownDetailStart extends GetView<CountdownTimerLogic> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri.uri(Uri.parse(controller.nxlfo.value)),
+              url: WebUri.uri(Uri.parse(controller.cmiwtq.value)),
             ),
             initialSettings: InAppWebViewSettings(
               cacheEnabled: true,
