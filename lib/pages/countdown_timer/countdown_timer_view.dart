@@ -11,7 +11,7 @@ class CountdownTimerView extends GetView<CountdownTimerLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.gaylord.value
+          () => controller.kuhlman.value
               ? const CircularProgressIndicator(color: Colors.white)
               : buildError(),
         ),
@@ -26,7 +26,7 @@ class CountdownTimerView extends GetView<CountdownTimerLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.tfvhyb();
+              controller.opgk();
             },
             icon: const Icon(
               Icons.restart_alt,

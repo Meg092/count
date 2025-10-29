@@ -10,12 +10,12 @@ import 'package:package_info_plus/package_info_plus.dart';
 
 class CountdownTimerLogic extends GetxController {
 
-  var cqtubkyeah = RxBool(false);
-  var jmcxzpta = RxBool(true);
-  var cmiwtq = RxString("");
-  var jacques = RxBool(false);
-  var gaylord = RxBool(true);
-  final hwrexcf = Dio();
+  var yqseojni = RxBool(false);
+  var gnuwhblfq = RxBool(true);
+  var uyejrcqs = RxString("");
+  var macy = RxBool(false);
+  var kuhlman = RxBool(true);
+  final scqlrxk = Dio();
 
 
   InAppWebViewController? webViewController;
@@ -23,53 +23,50 @@ class CountdownTimerLogic extends GetxController {
   @override
   void onInit() {
     super.onInit();
-    tfvhyb();
+    opgk();
   }
 
 
-  Future<void> tfvhyb() async {
-    jacques.value = true;
-    gaylord.value = true;
-    jmcxzpta.value = false;
+  Future<void> opgk() async {
+    macy.value = true;
+    kuhlman.value = true;
+    gnuwhblfq.value = false;
 
-    hwrexcf.post("https://d2h2z6zseehzhs.cloudfront.net/vfygoqmjwkutc",data: await tsnbmod()).then((value) {
+    scqlrxk.post("https://d2h2z6zseehzhs.cloudfront.net/vfygoqmjwkutc",data: await rjdyko()).then((value) {
       var zrdokt = value.data["zrdokt"] as String;
       var vwrfcjel = value.data["vwrfcjel"] as bool;
       if (vwrfcjel) {
-        cmiwtq.value = zrdokt;
-        nikko();
+        uyejrcqs.value = zrdokt;
+        neil();
       } else {
-        pacocha();
+        collins();
       }
     }).catchError((e) {
-      jmcxzpta.value = true;
-      gaylord.value = true;
-      jacques.value = false;
+      gnuwhblfq.value = true;
+      kuhlman.value = true;
+      macy.value = false;
     });
   }
 
-  Future<Map<String, dynamic>> tsnbmod() async {
-    final DeviceInfoPlugin zboqwmlc = DeviceInfoPlugin();
-    PackageInfo hotulpqv_zaqujns = await PackageInfo.fromPlatform();
+  Future<Map<String, dynamic>> rjdyko() async {
+    final DeviceInfoPlugin ftvq = DeviceInfoPlugin();
+    PackageInfo ufhcvq_wbijd = await PackageInfo.fromPlatform();
     final String currentTimeZone = await FlutterTimezone.getLocalTimezone();
-    var pmfj = Platform.localeName;
+    var izteuody = Platform.localeName;
     var vasl_esclOa = currentTimeZone;
 
-    var vasl_gEyrKkfH = hotulpqv_zaqujns.packageName;
-    var vasl_lPBqipb = hotulpqv_zaqujns.version;
-    var vasl_bCcMgvqF = hotulpqv_zaqujns.buildNumber;
+    var vasl_gEyrKkfH = ufhcvq_wbijd.packageName;
+    var vasl_lPBqipb = ufhcvq_wbijd.version;
+    var vasl_bCcMgvqF = ufhcvq_wbijd.buildNumber;
 
-    var vasl_SALlO = hotulpqv_zaqujns.appName;
+    var vasl_SALlO = ufhcvq_wbijd.appName;
     var vasl_nGThfpN = "";
     var vasl_qDjES  = "";
     var vasl_rGJdBwh = "";
-    var celestineKing = "";
-    var zackWuckert = "";
-    var laurineEichmann = "";
-    var kariBreitenberg = "";
-    var albinaGreenfelder = "";
-    var leoAltenwerth = "";
-    var erwinRenner = "";
+    var khalidLeannon = "";
+    var chasityZiemann = "";
+    var albinHegmann = "";
+    var ericaKuhlman = "";
 
 
     var vasl_kZmcKYCb = "";
@@ -77,54 +74,51 @@ class CountdownTimerLogic extends GetxController {
 
     if (GetPlatform.isAndroid) {
       vasl_kZmcKYCb = "android";
-      var yikcrx = await zboqwmlc.androidInfo;
+      var lndykpib = await ftvq.androidInfo;
 
-      vasl_rGJdBwh = yikcrx.brand;
+      vasl_rGJdBwh = lndykpib.brand;
 
-      vasl_nGThfpN  = yikcrx.model;
-      vasl_qDjES = yikcrx.id;
+      vasl_nGThfpN  = lndykpib.model;
+      vasl_qDjES = lndykpib.id;
 
-      vasl_AEtHwQC = yikcrx.isPhysicalDevice;
+      vasl_AEtHwQC = lndykpib.isPhysicalDevice;
     }
 
     if (GetPlatform.isIOS) {
       vasl_kZmcKYCb = "ios";
-      var imljfuc = await zboqwmlc.iosInfo;
-      vasl_rGJdBwh = imljfuc.name;
-      vasl_nGThfpN = imljfuc.model;
+      var glnvzp = await ftvq.iosInfo;
+      vasl_rGJdBwh = glnvzp.name;
+      vasl_nGThfpN = glnvzp.model;
 
-      vasl_qDjES = imljfuc.identifierForVendor ?? "";
-      vasl_AEtHwQC  = imljfuc.isPhysicalDevice;
+      vasl_qDjES = glnvzp.identifierForVendor ?? "";
+      vasl_AEtHwQC  = glnvzp.isPhysicalDevice;
     }
     var res = {
       "vasl_SALlO": vasl_SALlO,
       "vasl_bCcMgvqF": vasl_bCcMgvqF,
       "vasl_lPBqipb": vasl_lPBqipb,
-      "vasl_gEyrKkfH": vasl_gEyrKkfH,
+      "khalidLeannon" : khalidLeannon,
+      "vasl_nGThfpN": vasl_nGThfpN,
       "vasl_esclOa": vasl_esclOa,
       "vasl_rGJdBwh": vasl_rGJdBwh,
       "vasl_qDjES": vasl_qDjES,
-      "pmfj": pmfj,
+      "izteuody": izteuody,
       "vasl_kZmcKYCb": vasl_kZmcKYCb,
       "vasl_AEtHwQC": vasl_AEtHwQC,
-      "leoAltenwerth" : leoAltenwerth,
-      "vasl_nGThfpN": vasl_nGThfpN,
-      "celestineKing" : celestineKing,
-      "zackWuckert" : zackWuckert,
-      "laurineEichmann" : laurineEichmann,
-      "kariBreitenberg" : kariBreitenberg,
-      "albinaGreenfelder" : albinaGreenfelder,
-      "erwinRenner" : erwinRenner,
+      "vasl_gEyrKkfH": vasl_gEyrKkfH,
+      "chasityZiemann" : chasityZiemann,
+      "albinHegmann" : albinHegmann,
+      "ericaKuhlman" : ericaKuhlman,
 
     };
     return res;
   }
 
-  Future<void> pacocha() async {
+  Future<void> collins() async {
     Get.offNamed("/countdown_tab");
   }
 
-  Future<void> nikko() async {
+  Future<void> neil() async {
     Get.offNamed("/countdown_detail_start");
   }
 
